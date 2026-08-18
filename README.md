@@ -11,6 +11,7 @@ Extract positioned, structured content from 12+ formats — every chunk citable 
 ![Single binary](https://img.shields.io/badge/deploy-single%20binary%20~29MB-brightgreen)
 ![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)
 ![Tests](https://img.shields.io/badge/tests-142%20passing-success)
+[![OKF BundleDex](https://bundledex.net/static-badge.svg)](https://bundledex.net)
 
 English | [中文](README.zh.md)
 
